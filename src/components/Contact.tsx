@@ -1,89 +1,70 @@
 import React from 'react';
-import { motion } from 'framer-motion';
-import { Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Phone, Mail, MapPin } from 'lucide-react';
 
-const Contact = () => {
+const Footer = () => {
   return (
-    <section id="kontakt" className="section-padding bg-primary text-white">
+    <footer className="bg-primary text-white/60 py-16 px-6 border-t border-white/10">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <span className="text-xs uppercase tracking-[0.3em] font-medium text-accent mb-4 block">
-            Skontaktuj się z nami
-          </span>
-          <h2 className="text-4xl md:text-5xl font-serif mb-6">Jesteśmy do Twojej dyspozycji</h2>
-          <p className="text-gray-300 font-light">
-            Masz pytania dotyczące projektu mebli na wymiar, pomiaru lub wyceny? Zapraszamy do bezpośredniego kontaktu telefonicznego lub mailowego.
-          </p>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12 pb-12 border-b border-white/10">
+          <div>
+            <div className="flex items-center space-x-3 mb-4">
+              <img
+                src="/assets/aistudio/321584271_718588839775563_8766508383313738661_n_ca662b10.jpg"
+                alt="ZAMI Meble Logo"
+                className="w-10 h-10 object-cover rounded"
+                referrerPolicy="no-referrer"
+              />
+              <div className="flex flex-col">
+                <span className="text-xl font-serif font-bold text-white">
+                  ZAMI<span className="text-accent">.</span>MEBLE
+                </span>
+                <span className="text-[9px] uppercase tracking-widest text-white/50">
+                  Meble dla każdego
+                </span>
+              </div>
+            </div>
+            <p className="text-xs text-white/50 leading-relaxed font-light">
+              Profesjonalne meble na wymiar. 20 lat doświadczenia, własny warsztat stolarski, projekt 3D oraz montaż bez podwykonawców.
+            </p>
+          </div>
+
+          <div>
+            <h4 className="text-white font-serif text-lg mb-4">Szybki kontakt</h4>
+            <ul className="space-y-3 text-xs">
+              <li className="flex items-center space-x-3">
+                <MapPin size={16} className="text-accent flex-shrink-0" />
+                <span>Kościelna 86, 42-282 Kruszyna, Polska</span>
+              </li>
+              <li className="flex items-center space-x-3">
+                <Phone size={16} className="text-accent flex-shrink-0" />
+                <a href="tel:730915204" className="hover:text-accent transition-colors">730 915 204</a>
+              </li>
+              <li className="flex items-center space-x-3">
+                <Mail size={16} className="text-accent flex-shrink-0" />
+                <a href="mailto:MICHAL.ZASEPA@ZAMI.COM.PL" className="hover:text-accent transition-colors whitespace-nowrap">MICHAL.ZASEPA@ZAMI.COM.PL</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-white font-serif text-lg mb-4">Oferta</h4>
+            <ul className="space-y-2 text-xs font-light">
+              <li><a href="#oferta" className="hover:text-accent transition-colors">Kuchnie na wymiar i zamówienie</a></li>
+              <li><a href="#oferta" className="hover:text-accent transition-colors">Szafy i garderoby</a></li>
+              <li><a href="#oferta" className="hover:text-accent transition-colors">Stoły do jadalni</a></li>
+              <li><a href="#oferta" className="hover:text-accent transition-colors">Zabudowy wnęk i łazienkowe</a></li>
+              <li><a href="#oferta" className="hover:text-accent transition-colors">Wizualizacje 3D i pomiar</a></li>
+            </ul>
+          </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-            className="bg-white/5 p-8 border border-white/10 rounded flex flex-col items-center text-center group hover:border-accent transition-colors"
-          >
-            <div className="w-14 h-14 bg-accent/20 flex items-center justify-center text-accent rounded-full mb-6">
-              <Phone size={24} />
-            </div>
-            <h3 className="text-xs uppercase tracking-widest text-white/50 mb-2">Zadzwoń do nas</h3>
-            <a href="tel:730915204" className="text-xl font-serif hover:text-accent transition-colors">
-              730 915 204
-            </a>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            className="bg-white/5 p-8 border border-white/10 rounded flex flex-col items-center text-center group hover:border-accent transition-colors"
-          >
-            <div className="w-14 h-14 bg-accent/20 flex items-center justify-center text-accent rounded-full mb-6">
-              <Mail size={24} />
-            </div>
-            <h3 className="text-xs uppercase tracking-widest text-white/50 mb-2">Napisz e-mail</h3>
-            <a href="mailto:MICHAL.ZASEPA@ZAMI.COM.PL" className="text-sm md:text-base font-serif hover:text-accent transition-colors break-all">
-              MICHAL.ZASEPA@ZAMI.COM.PL
-            </a>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="bg-white/5 p-8 border border-white/10 rounded flex flex-col items-center text-center group hover:border-accent transition-colors"
-          >
-            <div className="w-14 h-14 bg-accent/20 flex items-center justify-center text-accent rounded-full mb-6">
-              <MapPin size={24} />
-            </div>
-            <h3 className="text-xs uppercase tracking-widest text-white/50 mb-2">Adres warsztatu</h3>
-            <p className="text-lg font-serif">
-              Kościelna 86, 42-282 Kruszyna
-            </p>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.3 }}
-            className="bg-white/5 p-8 border border-white/10 rounded flex flex-col items-center text-center group hover:border-accent transition-colors"
-          >
-            <div className="w-14 h-14 bg-accent/20 flex items-center justify-center text-accent rounded-full mb-6">
-              <Clock size={24} />
-            </div>
-            <h3 className="text-xs uppercase tracking-widest text-white/50 mb-2">Godziny otwarcia</h3>
-            <p className="text-lg font-serif">
-              Pon - Pt: 8:00 - 18:00
-            </p>
-          </motion.div>
+        <div className="flex flex-col md:flex-row justify-between items-center text-xs text-white/40">
+          <p>© {new Date().getFullYear()} ZAMI Meble na wymiar. Wszelkie prawa zastrzeżone.</p>
+          <p className="mt-2 md:mt-0 font-medium text-white/60">Kościelna 86, Kruszyna</p>
         </div>
       </div>
-    </section>
+    </footer>
   );
 };
 
-export default Contact;
+export default Footer;
