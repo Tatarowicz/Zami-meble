@@ -41,7 +41,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center space-x-3">
                 <Mail size={16} className="text-accent flex-shrink-0" />
-                <a href="mailto:MICHAL.ZASEPA@ZAMI.COM.PL" className="hover:text-accent transition-colors">MICHAL.ZASEPA@ZAMI.COM.PL</a>
+                <a href="mailto:MICHAL.ZASEPA@ZAMI.COM.PL" className="hover:text-accent transition-colors whitespace-nowrap">MICHAL.ZASEPA@ZAMI.COM.PL</a>
               </li>
             </ul>
           </div>
